@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --sidebar-width: 256px;
+  --header-height: 64px;
+}
+
+body {
+  @apply bg-gray-50 text-gray-900 antialiased;
+}
+
+.sidebar {
+  @apply fixed left-0 top-0 h-full w-64 bg-slate-800 text-white transition-transform;
+}
+
+.main-content {
+  @apply ml-64 pt-16 min-h-screen;
+}
+
+.card {
+  @apply bg-white rounded-lg shadow-sm border border-gray-200 p-6;
+}
+
+.kpi-card {
+  @apply card flex flex-col;
+}
+
+.kpi-value {
+  @apply text-3xl font-bold text-gray-900;
+}
+
+.kpi-label {
+  @apply text-sm text-gray-500 mt-1;
+}
+
+.chart-container {
+  @apply card h-80;
+}
